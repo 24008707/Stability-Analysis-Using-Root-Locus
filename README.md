@@ -1,4 +1,4 @@
-<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/c9a273e0-8fd2-4dba-ba5f-534a4b6d0414" /># Stability Analysis using Root Locus
+# Stability Analysis using Root Locus
 ## Aim:
 To analyse the stability of the system having open loop transfer function, G(S)=K/(S(S+2)(S+5)) using root locus and verify it using MATLAB. 
 ## Apparatus Required:
